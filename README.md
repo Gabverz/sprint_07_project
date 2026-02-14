@@ -1,6 +1,5 @@
-# sprint_07_project
+# Chicago Taxi Data Analysis Project - Transportation Patterns and Weather Impact Study
 
-Chicago Taxi Data Analysis Project - Transportation Patterns and Weather Impact Study
 ### Problem Context:
 Development of a comprehensive data analysis to understand taxi transportation patterns in Chicago during November 2017, examining company performance, popular destinations, and the impact of weather conditions on trip durations.
 
